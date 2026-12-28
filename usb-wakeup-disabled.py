@@ -23,6 +23,9 @@ idVendor: 4653
 
 Boardsource Lulu
 idVendor: 4273
+
+ZSA Voyager
+idVendor: 3297
 """
 
 from glob import glob
@@ -37,7 +40,7 @@ import os
 # I could also program it to accept an argument that indicates a new idVendor.
 
 # idVendor values for USB peripherals
-vendor_ids = ["046d", "03a8", "4653", "4273"]
+vendor_ids = ["046d", "03a8", "4653", "4273", "3297"]
 
 dirs_list = glob("/sys/bus/usb/devices/*/")
 
